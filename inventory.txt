@@ -1,0 +1,9 @@
+Ford Taurus|2018|Red|Sedan|Gasoline|29295.08
+Chevrolet Bolt Premier|2019|Gray|Sedan|Electric|41020.95
+Toyota Rav 4|2017|Brown|SUV|gasoline|25500.63
+Ford F150|2009|Black|Truck|Diesel|32427.76
+Dodge Charger|2016|Yellow|Sports|Gasoline|35000.00
+Mercedes Benz Metris Passenger|2015|White|Minivan|Gasoline|50132.38
+Chevy Corvette|2004|Blue|Sedan|Gasoline|50000.000000
+Ford Mustang|1966|Navyblue|Sedan|Gasoline|50000.000000
+Ford Cortina|1972|Black|Sedan|Gasoline|50000.00
